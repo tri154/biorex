@@ -1,4 +1,5 @@
-tensorflow == 2.18.0
+tensorflow[and-cuda]==2.18.0
+# tensorflow == 2.18.0
 tf-keras == 2.18.0
 transformers == 4.47.1
 accelerate == 1.2.1
