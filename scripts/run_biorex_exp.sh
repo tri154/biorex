@@ -1,5 +1,5 @@
 #!/bin/bash
- 
+
 cuda_visible_devices=$1
 
 task_name="biorex"
@@ -35,7 +35,7 @@ cuda_visible_devices=$cuda_visible_devices python src/run_ncbi_rel_exp.py \
   --save_steps 10 \
   --overwrite_output_dir \
   --max_seq_length 512
-  
+
 cp "biorex_model/test_results.tsv" "out_biorex_results.tsv"
 
 python src/utils/run_pubtator_eval.py --exp_option 'biored_eval' \
@@ -44,4 +44,3 @@ python src/utils/run_pubtator_eval.py --exp_option 'biored_eval' \
   --out_bin_result_file "out_biorex_bin_results.txt" \
   --out_result_file "out_biorex_results.txt" \
   --out_pred_pubtator_file "out_biorex_bin_results.pubtator"
-  

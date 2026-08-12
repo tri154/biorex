@@ -812,7 +812,7 @@ def main():
                 compute_metrics  = compute_metrics_with_labels,
                 main_metric_name = 'f1'
             )
-        learner.train(training_args.output_dir)
+        # learner.train(training_args.output_dir)
         tokenizer.save_pretrained(training_args.output_dir)
 
         model = TFAutoModelForSequenceClassification.from_pretrained(
