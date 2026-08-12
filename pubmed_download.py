@@ -1,7 +1,8 @@
 from transformers import AutoModel, AutoTokenizer
 
 # Specify the model and tokenizer name
-model_name = "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract"
+# model_name = "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract"
+model_name = "microsoft/BiomedNLP-PubMedBERT-base-uncased-abstract"
 
 # Load the model and tokenizer
 model = AutoModel.from_pretrained(model_name)
