@@ -1349,15 +1349,16 @@ def dump_documents_2_bert_format(
                         if to_mask_src_and_tgt:
                             tagged_sent = tagged_sent[0:ann.position] + '@' + id1type + 'Src$' + tagged_sent[ann.position + ann.length:]
                         else:
-                            tagged_sent = tagged_sent[0:ann.position + ann.length] + ' @' + id1type + 'Src/$' + tagged_sent[ann.position + ann.length:]
+                            tagged_sent = tagged_sent[0:ann.position + ann.length] + ' @/' + id1type + 'Src$' + tagged_sent[ann.position + ann.length:]
                             tagged_sent = tagged_sent[0:ann.position] + '@' + id1type + 'Src$ ' + tagged_sent[ann.position:]
                         is_Src_in = True
                         src_sent_ids.append(sent_id)
                     elif id2 in ann.ids:
                         if to_mask_src_and_tgt:
-                            tagged_sent = tagged_sent[0:ann.position] + '@' + id1type + 'Tgt$' + tagged_sent[ann.position + ann.length:]
+                            # tagged_sent = tagged_sent[0:ann.position] + '@' + id1type + 'Tgt$' + tagged_sent[ann.position + ann.length:]
+                            tagged_sent = tagged_sent[0:ann.position] + '@' + id2type + 'Tgt$' + tagged_sent[ann.position + ann.length:]
                         else:
-                            tagged_sent = tagged_sent[0:ann.position + ann.length] + ' @' + id2type + 'Tgt/$' + tagged_sent[ann.position + ann.length:]
+                            tagged_sent = tagged_sent[0:ann.position + ann.length] + ' @/' + id2type + 'Tgt$' + tagged_sent[ann.position + ann.length:]
                             tagged_sent = tagged_sent[0:ann.position] + '@' + id2type + 'Tgt$ ' + tagged_sent[ann.position:]
                         is_Tgt_in = True
                         tgt_sent_ids.append(sent_id)

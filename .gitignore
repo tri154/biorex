@@ -13,3 +13,14 @@ dstc7.egg-info/*
 \.spyproject/
 microsoft/*
 datasets/
+biored-source-code
+biorex_model
+datasets_copy
+*.txt
+*.pdf
+*.tsv
+*.pubtator
+*.zip
+pyrefly.toml
+*.PubTator
+
